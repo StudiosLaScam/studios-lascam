@@ -39,7 +39,7 @@
       },
       "2027-01-14": {
         "pretty": "Jeu 14/01",
-        "Studio image": "Matin + Après-midi",
+        "Studio image": "Après-midi",
         "Studio son": "Matin + Après-midi"
       },
       "2027-01-15": {
@@ -56,6 +56,11 @@
         "pretty": "Mer 20/01",
         "Studio image": "Après-midi",
         "Studio son": "Après-midi"
+      },
+      "2027-01-21": {
+        "pretty": "Jeu 21/01",
+        "Studio image": "Matin",
+        "Studio son": "—"
       },
       "2027-01-05": {
         "pretty": "Mar 05/01",
