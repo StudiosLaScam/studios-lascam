@@ -40,27 +40,17 @@
       "2027-01-14": {
         "pretty": "Jeu 14/01",
         "Studio image": "Après-midi",
-        "Studio son": "Matin + Après-midi"
+        "Studio son": "Matin"
       },
       "2027-01-15": {
         "pretty": "Ven 15/01",
         "Studio image": "Matin + Après-midi",
-        "Studio son": "Matin + Après-midi"
-      },
-      "2027-01-19": {
-        "pretty": "Mar 19/01",
-        "Studio image": "Après-midi",
-        "Studio son": "Après-midi"
-      },
-      "2027-01-20": {
-        "pretty": "Mer 20/01",
-        "Studio image": "Après-midi",
-        "Studio son": "Après-midi"
+        "Studio son": "Matin"
       },
       "2027-01-21": {
         "pretty": "Jeu 21/01",
         "Studio image": "Matin",
-        "Studio son": "—"
+        "Studio son": "Après-midi"
       },
       "2027-01-05": {
         "pretty": "Mar 05/01",
@@ -86,6 +76,36 @@
         "pretty": "Lun 18/01",
         "Studio image": "—",
         "Studio son": "Après-midi"
+      },
+      "2027-01-19": {
+        "pretty": "Mar 19/01",
+        "Studio image": "—",
+        "Studio son": "Après-midi"
+      },
+      "2027-01-20": {
+        "pretty": "Mer 20/01",
+        "Studio image": "—",
+        "Studio son": "Après-midi"
+      },
+      "2027-01-29": {
+        "pretty": "Ven 29/01",
+        "Studio image": "—",
+        "Studio son": "Après-midi"
+      }
+    }
+  },
+  "2027-02": {
+    "name": "Février 2027",
+    "dates": {
+      "2027-02-02": {
+        "pretty": "Mar 02/02",
+        "Studio image": "Après-midi",
+        "Studio son": "—"
+      },
+      "2027-02-03": {
+        "pretty": "Mer 03/02",
+        "Studio image": "Après-midi",
+        "Studio son": "—"
       }
     }
   }
