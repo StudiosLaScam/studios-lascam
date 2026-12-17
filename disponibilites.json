@@ -27,11 +27,6 @@
         "Studio image": "Matin",
         "Studio son": "Matin + Après-midi"
       },
-      "2027-01-12": {
-        "pretty": "Mar 12/01",
-        "Studio image": "Matin",
-        "Studio son": "Matin"
-      },
       "2027-01-13": {
         "pretty": "Mer 13/01",
         "Studio image": "Matin",
@@ -52,13 +47,13 @@
         "Studio image": "Matin",
         "Studio son": "Après-midi"
       },
+      "2027-01-26": {
+        "pretty": "Mar 26/01",
+        "Studio image": "Matin",
+        "Studio son": "—"
+      },
       "2027-01-05": {
         "pretty": "Mar 05/01",
-        "Studio image": "—",
-        "Studio son": "Matin + Après-midi"
-      },
-      "2027-01-06": {
-        "pretty": "Mer 06/01",
         "Studio image": "—",
         "Studio son": "Matin + Après-midi"
       },
@@ -69,6 +64,11 @@
       },
       "2027-01-11": {
         "pretty": "Lun 11/01",
+        "Studio image": "—",
+        "Studio son": "Matin"
+      },
+      "2027-01-12": {
+        "pretty": "Mar 12/01",
         "Studio image": "—",
         "Studio son": "Matin"
       },
